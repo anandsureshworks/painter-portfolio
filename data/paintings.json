@@ -1,0 +1,34 @@
+[
+  {
+    "id": "sunset-over-hills",
+    "title": "Sunset Over Hills",
+    "description": "Oil on canvas, 2024. A warm golden sunset casting long shadows across rolling hills.",
+    "category": "landscape",
+    "image": "/paintings/sunset-over-hills.svg",
+    "likes": 0
+  },
+  {
+    "id": "morning-lilies",
+    "title": "Morning Lilies",
+    "description": "Watercolor, 2024. Delicate water lilies catching the first light of dawn.",
+    "category": "floral",
+    "image": "/paintings/morning-lilies.svg",
+    "likes": 0
+  },
+  {
+    "id": "city-rain",
+    "title": "City in the Rain",
+    "description": "Acrylic on canvas, 2023. Urban reflections on rain-soaked streets at dusk.",
+    "category": "urban",
+    "image": "/paintings/city-rain.svg",
+    "likes": 0
+  },
+  {
+    "id": "autumn-forest",
+    "title": "Autumn Forest Path",
+    "description": "Oil on canvas, 2023. A winding trail through a forest ablaze with fall colors.",
+    "category": "landscape",
+    "image": "/paintings/autumn-forest.svg",
+    "likes": 0
+  }
+]
