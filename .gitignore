@@ -34,3 +34,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# OS Junk
+Thumbs.db
+
+# JS/Build additions
+node_modules/
+.env
+dist/
+*.log
